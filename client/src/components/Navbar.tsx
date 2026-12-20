@@ -30,7 +30,7 @@ const Navbar = () => {
           onClick={closeMenu}
           className="text-2xl font-extrabold tracking-tight text-[var(--text-primary)]"
         >
-          Mahmoud<span className="text-indigo-600">.</span>
+          Mahmoud Ayoub<span className="text-indigo-600">.</span>
         </a>
 
         {/* Desktop Navigation */}

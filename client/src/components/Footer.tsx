@@ -1,4 +1,3 @@
-import { Heart } from "lucide-react";
 import { useLanguage } from "../context/LanguageContext";
 
 const Footer = () => {
@@ -58,11 +57,12 @@ const Footer = () => {
         <p className="text-sm text-[var(--text-secondary)]">
           © {new Date().getFullYear()} Mahmoud Ayoub. {t.footer.rights}
         </p>
-
-        <p className="flex items-center gap-1 text-sm text-[var(--text-secondary)]">
-          {t.footer.madeWith}
-          <Heart size={15} className="fill-red-500 text-red-500" />
-        </p>
+        <a
+          href="https://github.com/mahayoub123"
+          className="text-sm text-[var(--text-secondary)] hover:text-indigo-600 dark:hover:text-indigo-400"
+        >
+          Github
+        </a>
       </div>
     </footer>
   );

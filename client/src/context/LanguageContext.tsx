@@ -42,14 +42,18 @@ const translations = {
         eyebrow: "ABOUT ME",
         title: "Who Am I?",
         description:
-          "A developer with a background in both Information Engineering and Business Administration.",
+          "A developer with a background in both Information System Engineering and Business Administration.",
         paragraph1:
           "I am a Full-Stack Developer passionate about building modern and practical web applications.",
         paragraph2:
-          "I hold a Bachelor's degree in Information Engineering, specializing in Software Application Development, from Syrian Virtual University.",
+          "I hold a Bachelor's degree in Information  System Engineering, specializing in Software Application Development, from Syrian Virtual University.",
         paragraph3:
           "I also hold a Bachelor's degree in Business Administration from Tartous University. Combining these two fields helps me understand both technical requirements and business needs.",
         education: "Education",
+        informationSystemEngineering: "Information System Engineering",
+        businessAdministration: "Business Administration",
+        syrianVirtualUniversity: "Syrian Virtual University",
+        tartousUniversity: "Tartous University",
       },
 
       skills: {
@@ -103,30 +107,137 @@ const translations = {
 
         items: [
           {
-            title: "Educational Platform",
+            title: "Growsync Project",
             description:
-              "A full-stack educational platform built with React, TypeScript, Node.js and Express.",
-            image: "/images/education-preview.jpg",
-            technologies: ["React", "TypeScript", "Node.js", "Express"],
-            liveUrl: "",
+              "Full-Stack multi page application developed with React.js, React Redux,Tailwind ,Typescript in front end and Node.js and Express in backend. This Project supports English and German languages. ",
+            image: "/images/Growsync.png",
+            technologies: [
+              "React",
+              "React Redux",
+              "TailwindCSS",
+              "Typescript",
+              "Node.js",
+              "Express",
+            ],
+            liveUrl: "https://growsync-project.onrender.com/login",
             githubUrl: "",
           },
           {
-            title: "Euphoria E-commerce",
+            title: "Edu Platform ",
             description:
-              "A modern e-commerce website with product pages, authentication and responsive design.",
-            image: "/images/euphoria-preview.jpg",
-            technologies: ["React", "TypeScript", "Node.js", "Tailwind CSS"],
-            liveUrl: "",
+              "This project contains a CRUD application made with Node.JS and Express in back-end and Bootstrap in front-end, with ability to add courses and enroll to it in addition to other features you can discover if you visit the project from the link below. ",
+            image: "/images/eduPlatform.PNG",
+            technologies: ["Bootstrap", "Node.js", "Express"],
+            liveUrl: " https://edu-platform-second-deploy.onrender.com/",
             githubUrl: "",
           },
           {
-            title: "Social Media Website",
+            title: "Express-Blog-Project ",
             description:
-              "A social media application with a modern interface and interactive features.",
-            image: "/images/social-preview.jpg",
-            technologies: ["React", "JavaScript", "CSS"],
-            liveUrl: "",
+              "Full-Stack Multi Page Application with Node.JS and Express in addition to React, Tailwind CSS and TypeScript with animation.",
+            image: "/images/Express-Blog-Project.PNG",
+            technologies: [
+              "React",
+              "TypeScript",
+              "Express",
+              "Node.js",
+              "Tailwind CSS",
+            ],
+            liveUrl: " https://express-blog-project-oiyv.onrender.com",
+            githubUrl: "",
+          },
+          {
+            title: "Social-Media-Website",
+            description:
+              "Full-Stack multi page application developed with React, Node and Tailwind CSS with Express server with ability to publish posts edit them and delete them, follow others and see what they post. ",
+            image: "/images/media.png",
+            technologies: [
+              "React",
+              "Typescript",
+              "TailwindCSS",
+              "Node.js",
+              "Express",
+            ],
+            liveUrl: "https://social-media-website-ﬁfth-deploy.onrender.com/",
+            githubUrl: "",
+          },
+
+          {
+            title: "Real-Time -Website ",
+            description:
+              "Full-Stack multi page application developed with React, Node and Tailwind CSS with Express server with ability to chat with others.",
+            image: "/images/realtime.png",
+            technologies: [
+              "React",
+              "Typescript",
+              "TailwindCSS",
+              "Node.js",
+              "Express",
+            ],
+            liveUrl: "https://realtime-chat-app-deploy.onrender.com/",
+            githubUrl: "",
+          },
+
+          {
+            title: "My Video-Website ",
+            description:
+              "Full-Stack multi page application developed with React, Node and Tailwind CSS with Express server",
+            image: "/images/website.png",
+            technologies: [
+              "React",
+              "Typescript",
+              "TailwindCSS",
+              "Node.js",
+              "Express",
+            ],
+            liveUrl: "https://my-video-website-deploy.onrender.com",
+            githubUrl: "",
+          },
+          {
+            title: "Style loom-Website ",
+            description:
+              "Multi page application made by react, tailwind ,redux and typescript with animation and dark/light mode",
+            image: "/images/loom.png",
+            technologies: ["React", "Typescript", "TailwindCSS"],
+            liveUrl: " https://nimble-entremet-efb8f5.netlify.app/",
+            githubUrl: "",
+          },
+
+          {
+            title: "Banking Company Website",
+            description:
+              "Multi page application made by react, tailwind ,redux and typescrip",
+            image: "/images/company.PNG",
+            technologies: ["React", "Redux", "Typescript", "TailwindCSS"],
+            liveUrl: "https://banking-company-website-apvj.vercel.app/",
+            githubUrl: "",
+          },
+          {
+            title: "NFT Website",
+            description:
+              "Multi page application made by react, tailwind ,redux and typescript",
+            image: "/images/nft.png",
+            technologies: ["React", "Redux", "Typescript", "TailwindCSS"],
+            liveUrl: " https://nft-website-io2j.vercel.app/",
+            githubUrl: "",
+          },
+
+          {
+            title: "NexGen",
+            description:
+              "Multi page application made by react, tailwind ,redux and typescript",
+            image: "/images/nexgen.png",
+            technologies: ["React", "Redux", "Typescript", "TailwindCSS"],
+            liveUrl: "https://nex-gen-website-7y2n.vercel.app/",
+            githubUrl: "",
+          },
+          {
+            title: "Health Website",
+            description:
+              "Multi page application made by react, tailwind ,redux and typescript",
+            image: "/images/health website.png",
+            technologies: ["React", "Redux", "Typescript", "TailwindCSS"],
+            liveUrl: "https://health-website-6zwj.vercel.app/",
             githubUrl: "",
           },
         ],
@@ -167,7 +278,7 @@ const translations = {
 
         email: "Email",
         location: "Location",
-
+        region: "Tartous Syria",
         form: {
           name: "Your Name",
           email: "Your Email",
@@ -217,10 +328,14 @@ const translations = {
         paragraph1:
           "Ich bin Full-Stack-Entwickler und interessiere mich besonders für die Entwicklung moderner und praktischer Webanwendungen.",
         paragraph2:
-          "Ich habe einen Bachelorabschluss in Information Engineering mit Schwerpunkt Software Application Development an der Syrian Virtual University erworben.",
+          "Ich habe einen Bachelorabschluss in Informatik mit Schwerpunkt Software Application Development an der Syrische Virtuelle Universität erworben.",
         paragraph3:
           "Außerdem habe ich einen Bachelorabschluss in Betriebswirtschaftslehre an der Universität Tartous erworben. Die Kombination beider Fachrichtungen hilft mir, sowohl technische Anforderungen als auch geschäftliche Bedürfnisse zu verstehen.",
-        education: "Ausbildung",
+        education: "Bildung",
+        informationSystemEngineering: "Informatik",
+        businessAdministration: "Betriebswirtschaftslehre",
+        syrianVirtualUniversity: "Syrische Virtuelle Universität",
+        tartousUniversity: "Universität Tartous",
       },
 
       skills: {
@@ -274,30 +389,137 @@ const translations = {
 
         items: [
           {
-            title: "Bildungsplattform",
+            title: "Growsync Projekt ",
             description:
-              "Eine Full-Stack-Bildungsplattform, entwickelt mit React, TypeScript, Node.js und Express.",
-            image: "/images/education-preview.jpg",
-            technologies: ["React", "TypeScript", "Node.js", "Express"],
-            liveUrl: "",
+              "Mehrseitige Full-Stack-Anwendung, entwickelt mit React.js, React Redux, Tailwind CSS und TypeScript im Front-End sowie Node.js und Express im Back-End. Das Projekt unterstützt die Sprachen Englisch und Deutsch. ",
+            image: "/images/Growsync.png",
+            technologies: [
+              "React",
+              "React Redux",
+              "TailwindCSS",
+              "Typescript",
+              "Node.js",
+              "Express",
+            ],
+            liveUrl: "https://growsync-project.onrender.com/login",
             githubUrl: "",
           },
           {
-            title: "Euphoria E-Commerce",
+            title: "Bildungsplattform",
             description:
-              "Eine moderne E-Commerce-Website mit Produktseiten, Authentifizierung und responsivem Design.",
-            image: "/images/euphoria-preview.jpg",
-            technologies: ["React", "TypeScript", "Node.js", "Tailwind CSS"],
-            liveUrl: "",
+              "Dieses Projekt umfasst eine CRUD-Anwendung, die im Back-End mit Node.js und Express und im Front-End mit Bootstrap entwickelt wurde. Es ermöglicht das Hinzufügen von Kursen und die Anmeldung zu diesen sowie weitere Funktionen, die Sie entdecken können, wenn Sie das Projekt über den untenstehenden Link besuchen. ",
+            image: "/images/eduPlatform.PNG",
+            technologies: ["Bootstrap", "Node.js", "Express"],
+            liveUrl: " https://edu-platform-second-deploy.onrender.com/",
+            githubUrl: "",
+          },
+          {
+            title: "Express-Blog-Projekt ",
+            description:
+              "Mehrseitige Full-Stack-Anwendung mit Node.js und Express sowie React, Tailwind CSS und TypeScript, inklusive Animationen.",
+            image: "/images/Express-Blog-Project.PNG",
+            technologies: [
+              "React",
+              "TypeScript",
+              "Express",
+              "Node.js",
+              "Tailwind CSS",
+            ],
+            liveUrl: " https://express-blog-project-oiyv.onrender.com",
             githubUrl: "",
           },
           {
             title: "Social-Media-Website",
             description:
-              "Eine Social-Media-Anwendung mit einer modernen Benutzeroberfläche und interaktiven Funktionen.",
-            image: "/images/social-preview.jpg",
-            technologies: ["React", "JavaScript", "CSS"],
-            liveUrl: "",
+              "Mehrseitige Full-Stack-Anwendung, entwickelt mit React, Node.js und Tailwind CSS sowie einem Express-Server, mit der Möglichkeit, Beiträge zu veröﬀentlichen, zu bearbeiten und zu löschen, anderen Nutzern zu folgen und deren Beiträge zu sehen. ",
+            image: "/images/media.png",
+            technologies: [
+              "React",
+              "Typescript",
+              "TailwindCSS",
+              "Node.js",
+              "Express",
+            ],
+            liveUrl: "https://social-media-website-ﬁfth-deploy.onrender.com/",
+            githubUrl: "",
+          },
+
+          {
+            title: "Echtzeit-Website ",
+            description:
+              "Mehrseitige Full-Stack-Anwendung, entwickelt mit React, Node.js und Tailwind CSS sowie einem Express-Server, mit der Möglichkeit, in Echtzeit mit anderen Nutzern zu chatten. ",
+            image: "/images/realtime.png",
+            technologies: [
+              "React",
+              "Typescript",
+              "TailwindCSS",
+              "Node.js",
+              "Express",
+            ],
+            liveUrl: "https://realtime-chat-app-deploy.onrender.com/",
+            githubUrl: "",
+          },
+
+          {
+            title: "Meine Video-Website ",
+            description:
+              "Mehrseitige Full-Stack-Anwendung, entwickelt mit React, Node.js und Tailwind CSS sowie einem Express-Server.",
+            image: "/images/website.png",
+            technologies: [
+              "React",
+              "Typescript",
+              "TailwindCSS",
+              "Node.js",
+              "Express",
+            ],
+            liveUrl: "https://my-video-website-deploy.onrender.com",
+            githubUrl: "",
+          },
+          {
+            title: "Style loom-Website ",
+            description:
+              "Mehrseitige Anwendung, entwickelt mit React, Tailwind CSS, Redux und TypeScript, inklusive Animationen sowie Darkund Light-Mode. ",
+            image: "/images/loom.png",
+            technologies: ["React", "Typescript", "TailwindCSS"],
+            liveUrl: " https://nimble-entremet-efb8f5.netlify.app/",
+            githubUrl: "",
+          },
+
+          {
+            title: "Website eines Bankunternehmens ",
+            description:
+              "Mehrseitige Anwendung, entwickelt mit React, Tailwind CSS, Redux und TypeScript",
+            image: "/images/company.PNG",
+            technologies: ["React", "Redux", "Typescript", "TailwindCSS"],
+            liveUrl: "https://banking-company-website-apvj.vercel.app/",
+            githubUrl: "",
+          },
+          {
+            title: "NFT Website",
+            description:
+              "Mehrseitige Anwendung, entwickelt mit React, Tailwind CSS, Redux und TypeScript",
+            image: "/images/nft.png",
+            technologies: ["React", "Redux", "Typescript", "TailwindCSS"],
+            liveUrl: " https://nft-website-io2j.vercel.app/",
+            githubUrl: "",
+          },
+
+          {
+            title: "NexGen",
+            description:
+              "Mehrseitige Anwendung, entwickelt mit React, Tailwind CSS, Redux und TypeScript",
+            image: "/images/nexgen.png",
+            technologies: ["React", "Redux", "Typescript", "TailwindCSS"],
+            liveUrl: "https://nex-gen-website-7y2n.vercel.app/",
+            githubUrl: "",
+          },
+          {
+            title: "Health Website",
+            description:
+              "Mehrseitige Anwendung, entwickelt mit React, Tailwind CSS, Redux und TypeScript",
+            image: "/images/health website.png",
+            technologies: ["React", "Redux", "Typescript", "TailwindCSS"],
+            liveUrl: "https://health-website-6zwj.vercel.app/",
             githubUrl: "",
           },
         ],
@@ -338,6 +560,7 @@ const translations = {
 
         email: "E-Mail",
         location: "Standort",
+        region: "Tartous Syrien",
 
         form: {
           name: "Ihr Name",

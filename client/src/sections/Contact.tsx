@@ -29,8 +29,7 @@ const Contact = () => {
               <div>
                 <h3 className="font-semibold">{content.email}</h3>
                 <p className="text-sm text-[var(--text-secondary)]">
-                  {/* ضع بريدك الإلكتروني هنا */}
-                  your-email@example.com
+                  mahmoudyaseenayoub@gmail.com
                 </p>
               </div>
             </div>
@@ -43,7 +42,7 @@ const Contact = () => {
               <div>
                 <h3 className="font-semibold">{content.location}</h3>
                 <p className="text-sm text-[var(--text-secondary)]">
-                  {/* أضف موقعك الذي تريد عرضه */}
+                  {content.region}
                 </p>
               </div>
             </div>

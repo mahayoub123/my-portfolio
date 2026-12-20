@@ -31,11 +31,11 @@ const About = () => {
               </span>
 
               <h3 className="mb-2 text-xl font-bold">
-                Information Engineering
+                {content.informationSystemEngineering}
               </h3>
 
               <p className="text-sm leading-6 text-[var(--text-secondary)]">
-                Syrian Virtual University
+                {content.syrianVirtualUniversity}
               </p>
             </div>
 
@@ -45,11 +45,11 @@ const About = () => {
               </span>
 
               <h3 className="mb-2 text-xl font-bold">
-                Business Administration
+                {content.businessAdministration}
               </h3>
 
               <p className="text-sm leading-6 text-[var(--text-secondary)]">
-                Tartous University
+                {content.tartousUniversity}
               </p>
             </div>
           </div>
