@@ -1,0 +1,81 @@
+import { ExternalLink } from "lucide-react";
+import { useLanguage } from "../context/LanguageContext";
+
+export interface Project {
+  title: string;
+  description: string;
+  image: string;
+  technologies: string[];
+  liveUrl?: string;
+  githubUrl?: string;
+}
+
+interface ProjectCardProps {
+  project: Project;
+}
+
+const ProjectCard = ({ project }: ProjectCardProps) => {
+  const { t } = useLanguage();
+  const content = t.sections.projects;
+
+  return (
+    <article className="group overflow-hidden rounded-2xl border border-[var(--border-color)] bg-[var(--bg-primary)] transition-all duration-300 hover:-translate-y-2 hover:shadow-xl">
+      <div className="relative overflow-hidden">
+        <img
+          src={project.image}
+          alt={project.title}
+          className="h-56 w-full object-cover transition-transform duration-500 group-hover:scale-105"
+        />
+      </div>
+
+      <div className="p-6">
+        <h3 className="mb-3 text-xl font-bold text-[var(--text-primary)]">
+          {project.title}
+        </h3>
+
+        <p className="mb-5 leading-7 text-[var(--text-secondary)]">
+          {project.description}
+        </p>
+
+        <div className="mb-6 flex flex-wrap gap-2">
+          {project.technologies.map((technology) => (
+            <span
+              key={technology}
+              className="rounded-full bg-[var(--bg-secondary)] px-3 py-1 text-xs font-medium text-[var(--text-secondary)]"
+            >
+              {technology}
+            </span>
+          ))}
+        </div>
+
+        <div className="flex flex-wrap gap-4">
+          {project.liveUrl && (
+            <a
+              href={project.liveUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 text-sm font-semibold text-indigo-600 transition-colors hover:text-indigo-500 dark:text-indigo-400"
+            >
+              {content.livePreview}
+              <ExternalLink size={16} />
+            </a>
+          )}
+
+          {project.githubUrl && (
+            <a
+              href={project.githubUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 text-sm font-semibold text-[var(--text-secondary)] transition-colors hover:text-[var(--text-primary)]"
+            >
+              {content.github}
+              <ExternalLink size={16} />
+            </a>
+          )}
+        </div>
+      </div>
+    </article>
+  );
+};
+
+export default ProjectCard;

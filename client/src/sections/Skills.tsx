@@ -1,0 +1,78 @@
+import SectionTitle from "../components/SectionTitle";
+import SkillCard from "../components/SkillCard";
+import { useLanguage } from "../context/LanguageContext";
+
+const Skills = () => {
+  const { t } = useLanguage();
+  const content = t.sections.skills;
+
+  const skills = [
+    {
+      name: "HTML",
+      category: content.categories.frontend,
+    },
+    {
+      name: "CSS",
+      category: content.categories.frontend,
+    },
+    {
+      name: "JavaScript",
+      category: content.categories.programming,
+    },
+    {
+      name: "TypeScript",
+      category: content.categories.programming,
+    },
+    {
+      name: "React.js",
+      category: content.categories.frontend,
+    },
+    {
+      name: "Tailwind CSS",
+      category: content.categories.frontend,
+    },
+    {
+      name: "Node.js",
+      category: content.categories.backend,
+    },
+    {
+      name: "Express.js",
+      category: content.categories.backend,
+    },
+    {
+      name: "Python",
+      category: content.categories.programming,
+    },
+    {
+      name: "Django",
+      category: content.categories.backend,
+    },
+  ];
+
+  return (
+    <section
+      id="skills"
+      className="bg-[var(--bg-primary)] px-6 py-24 text-[var(--text-primary)] transition-colors duration-300"
+    >
+      <div className="mx-auto max-w-7xl">
+        <SectionTitle
+          eyebrow={content.eyebrow}
+          title={content.title}
+          description={content.description}
+        />
+
+        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+          {skills.map((skill) => (
+            <SkillCard
+              key={skill.name}
+              name={skill.name}
+              category={skill.category}
+            />
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+};
+
+export default Skills;
