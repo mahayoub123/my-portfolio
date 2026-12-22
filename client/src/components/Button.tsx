@@ -1,9 +1,10 @@
-import { motion, useReducedMotion } from "framer-motion";
-import type { ButtonHTMLAttributes } from "react";
+import { motion, useReducedMotion, type HTMLMotionProps } from "framer-motion";
+import type { ReactNode } from "react";
 
-interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
+type ButtonProps = Omit<HTMLMotionProps<"button">, "children"> & {
+  children?: ReactNode;
   variant?: "primary" | "secondary" | "outline";
-}
+};
 
 const Button = ({
   children,
