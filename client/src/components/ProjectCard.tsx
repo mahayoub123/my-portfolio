@@ -1,3 +1,4 @@
+import { motion, useReducedMotion } from "framer-motion";
 import { ExternalLink } from "lucide-react";
 import { useLanguage } from "../context/LanguageContext";
 
@@ -17,11 +18,17 @@ interface ProjectCardProps {
 const ProjectCard = ({ project }: ProjectCardProps) => {
   const { t } = useLanguage();
   const content = t.sections.projects;
+  const reduce = useReducedMotion();
 
   return (
-    <article className="group overflow-hidden rounded-2xl border border-[var(--border-color)] bg-[var(--bg-primary)] transition-all duration-300 hover:-translate-y-2 hover:shadow-xl">
+    <motion.article whileHover={reduce ? undefined : { y: -8 }} transition={{ duration: 0.25 }} className="group overflow-hidden rounded-2xl border border-[var(--border-color)] bg-[var(--bg-primary)] transition-all duration-300 hover:shadow-xl">
       <div className="relative overflow-hidden">
-        <img
+        <motion.img
+          initial={reduce ? false : { scale: 1.08, opacity: 0.7 }}
+          whileInView={{ scale: 1, opacity: 1 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.8 }}
+          whileHover={reduce ? undefined : { scale: 1.06 }}
           src={project.image}
           alt={project.title}
           className="h-56 w-full object-cover transition-transform duration-500 group-hover:scale-105"
@@ -74,7 +81,7 @@ const ProjectCard = ({ project }: ProjectCardProps) => {
           )}
         </div>
       </div>
-    </article>
+    </motion.article>
   );
 };
 

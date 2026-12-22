@@ -1,7 +1,9 @@
+import { motion, useReducedMotion } from "framer-motion";
 import { useLanguage } from "../context/LanguageContext";
 
 const Footer = () => {
   const { t } = useLanguage();
+  const reduce = useReducedMotion();
 
   const quickLinks = [
     { name: t.nav.home, href: "#home" },
@@ -12,10 +14,10 @@ const Footer = () => {
   ];
 
   return (
-    <footer className="border-t border-[var(--border-color)] bg-[var(--bg-secondary)] px-6 py-12 transition-colors duration-300">
-      <div className="mx-auto grid max-w-7xl gap-10 sm:grid-cols-2 lg:grid-cols-3">
+    <motion.footer initial={reduce ? false : { opacity: 0, y: 24 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.7 }} className="border-t border-[var(--border-color)] bg-[var(--bg-secondary)] px-6 py-12 transition-colors duration-300">
+      <motion.div variants={{ hidden: {}, visible: { transition: { staggerChildren: 0.12 } } }} initial={reduce ? false : "hidden"} whileInView={reduce ? undefined : "visible"} viewport={{ once: true }} className="mx-auto grid max-w-7xl gap-10 sm:grid-cols-2 lg:grid-cols-3">
         {/* Brand */}
-        <div>
+        <motion.div variants={{ hidden: { opacity: 0, y: 20 }, visible: { opacity: 1, y: 0 } }}>
           <a
             href="#home"
             className="text-2xl font-extrabold text-[var(--text-primary)]"
@@ -26,10 +28,10 @@ const Footer = () => {
           <p className="mt-4 max-w-sm text-sm leading-7 text-[var(--text-secondary)]">
             {t.footer.description}
           </p>
-        </div>
+        </motion.div>
 
         {/* Quick Links */}
-        <div>
+        <motion.div variants={{ hidden: { opacity: 0, y: 20 }, visible: { opacity: 1, y: 0 } }}>
           <ul className="flex flex-col gap-3">
             {quickLinks.map((link) => (
               <li key={link.href}>
@@ -42,15 +44,15 @@ const Footer = () => {
               </li>
             ))}
           </ul>
-        </div>
+        </motion.div>
 
         {/* Social Links */}
-        <div>
+        <motion.div variants={{ hidden: { opacity: 0, y: 20 }, visible: { opacity: 1, y: 0 } }}>
           <p className="text-sm leading-7 text-[var(--text-secondary)]">
             {t.footer.description}
           </p>
-        </div>
-      </div>
+        </motion.div>
+      </motion.div>
 
       {/* Copyright */}
       <div className="mx-auto mt-10 flex max-w-7xl flex-col items-center justify-between gap-4 border-t border-[var(--border-color)] pt-6 text-center sm:flex-row">
@@ -64,7 +66,7 @@ const Footer = () => {
           Github
         </a>
       </div>
-    </footer>
+    </motion.footer>
   );
 };
 

@@ -1,10 +1,19 @@
+import { motion, useReducedMotion } from "framer-motion";
+
 import SectionTitle from "../components/SectionTitle";
 import SkillCard from "../components/SkillCard";
 import { useLanguage } from "../context/LanguageContext";
 
+import {
+  scrollRevealVariants,
+  staggerContainerVariants,
+  cardVariants,
+} from "../animations/variants";
+
 const Skills = () => {
   const { t } = useLanguage();
   const content = t.sections.skills;
+  const shouldReduceMotion = useReducedMotion();
 
   const skills = [
     {
@@ -49,27 +58,53 @@ const Skills = () => {
     },
   ];
 
+  const motionProps = shouldReduceMotion
+    ? {}
+    : {
+        initial: "hidden" as const,
+        whileInView: "visible" as const,
+        viewport: { once: true, amount: 0.15 },
+      };
+
   return (
     <section
       id="skills"
       className="bg-[var(--bg-primary)] px-6 py-24 text-[var(--text-primary)] transition-colors duration-300"
     >
       <div className="mx-auto max-w-7xl">
-        <SectionTitle
-          eyebrow={content.eyebrow}
-          title={content.title}
-          description={content.description}
-        />
+        {/* Section Title */}
+        <motion.div {...motionProps} variants={scrollRevealVariants}>
+          <SectionTitle
+            eyebrow={content.eyebrow}
+            title={content.title}
+            description={content.description}
+          />
+        </motion.div>
 
-        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+        {/* Skills Grid */}
+        <motion.div
+          {...motionProps}
+          variants={staggerContainerVariants}
+          className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4"
+        >
           {skills.map((skill) => (
-            <SkillCard
+            <motion.div
               key={skill.name}
-              name={skill.name}
-              category={skill.category}
-            />
+              variants={shouldReduceMotion ? undefined : cardVariants}
+              whileHover={
+                shouldReduceMotion
+                  ? undefined
+                  : {
+                      y: -7,
+                      scale: 1.03,
+                    }
+              }
+              transition={{ duration: 0.25 }}
+            >
+              <SkillCard name={skill.name} category={skill.category} />
+            </motion.div>
           ))}
-        </div>
+        </motion.div>
       </div>
     </section>
   );

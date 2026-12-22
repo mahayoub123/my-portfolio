@@ -1,3 +1,4 @@
+import { motion, useReducedMotion } from "framer-motion";
 import { Mail } from "lucide-react";
 
 interface SocialLinksProps {
@@ -7,13 +8,14 @@ interface SocialLinksProps {
 }
 
 const SocialLinks = ({ github, linkedin, email }: SocialLinksProps) => {
+  const reduce = useReducedMotion();
   const linkClass =
     "flex h-11 w-11 items-center justify-center rounded-xl border border-[var(--border-color)] text-sm font-bold text-[var(--text-primary)] transition-all duration-300 hover:-translate-y-1 hover:border-indigo-500 hover:text-indigo-500";
 
   return (
-    <div className="flex items-center gap-3">
+    <motion.div initial={reduce ? false : "hidden"} animate="visible" variants={{ hidden: {}, visible: { transition: { staggerChildren: 0.1 } } }} className="flex items-center gap-3">
       {github && (
-        <a
+        <motion.a initial={reduce ? false : { opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.4 }} whileHover={reduce ? undefined : { y: -5, rotate: -4, scale: 1.08 }} whileTap={reduce ? undefined : { scale: 0.94 }}
           href={github}
           target="_blank"
           rel="noopener noreferrer"
@@ -21,11 +23,11 @@ const SocialLinks = ({ github, linkedin, email }: SocialLinksProps) => {
           className={linkClass}
         >
           GH
-        </a>
+        </motion.a>
       )}
 
       {linkedin && (
-        <a
+        <motion.a initial={reduce ? false : { opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.4, delay: 0.1 }} whileHover={reduce ? undefined : { y: -5, rotate: 4, scale: 1.08 }} whileTap={reduce ? undefined : { scale: 0.94 }}
           href={linkedin}
           target="_blank"
           rel="noopener noreferrer"
@@ -33,15 +35,15 @@ const SocialLinks = ({ github, linkedin, email }: SocialLinksProps) => {
           className={linkClass}
         >
           in
-        </a>
+        </motion.a>
       )}
 
       {email && (
-        <a href={`mailto:${email}`} aria-label="Email" className={linkClass}>
+        <motion.a initial={reduce ? false : { opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.4, delay: 0.2 }} whileHover={reduce ? undefined : { y: -5, scale: 1.08 }} whileTap={reduce ? undefined : { scale: 0.94 }} href={`mailto:${email}`} aria-label="Email" className={linkClass}>
           <Mail size={19} />
-        </a>
+        </motion.a>
       )}
-    </div>
+    </motion.div>
   );
 };
 

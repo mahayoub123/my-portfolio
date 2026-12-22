@@ -1,33 +1,17 @@
 const API_URL = import.meta.env.VITE_API_URL;
 
-export interface ContactData {
-  name: string;
-  email: string;
-  subject: string;
-  message: string;
-}
-
-interface ApiResponse<T> {
+interface HealthResponse {
   success: boolean;
   message: string;
-  data?: T;
 }
 
-export const submitContactForm = async (
-  contactData: ContactData,
-): Promise<ApiResponse<ContactData>> => {
-  const response = await fetch(`${API_URL}/contact`, {
-    method: "POST",
-    headers: {
-      "Content-Type": "application/json",
-    },
-    body: JSON.stringify(contactData),
-  });
+export const checkBackendConnection = async (): Promise<HealthResponse> => {
+  const response = await fetch(`${API_URL}/health`);
 
-  const result: ApiResponse<ContactData> = await response.json();
+  const result: HealthResponse = await response.json();
 
   if (!response.ok) {
-    throw new Error(result.message || "Something went wrong");
+    throw new Error(result.message || "Backend connection failed");
   }
 
   return result;

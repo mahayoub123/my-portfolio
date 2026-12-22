@@ -1,15 +1,19 @@
+import { motion, useReducedMotion } from "framer-motion";
 import { Languages } from "lucide-react";
 import { useLanguage } from "../context/LanguageContext";
 
 const LanguageToggle = () => {
   const { language, setLanguage } = useLanguage();
+  const reduce = useReducedMotion();
 
   const toggleLanguage = () => {
     setLanguage(language === "en" ? "de" : "en");
   };
 
   return (
-    <button
+    <motion.button
+      whileHover={reduce ? undefined : { y: -2, scale: 1.04 }}
+      whileTap={reduce ? undefined : { scale: 0.95 }}
       type="button"
       onClick={toggleLanguage}
       aria-label="Change language"
@@ -17,7 +21,7 @@ const LanguageToggle = () => {
     >
       <Languages size={18} />
       {language.toUpperCase()}
-    </button>
+    </motion.button>
   );
 };
 

@@ -1,3 +1,4 @@
+import { motion, useReducedMotion } from "framer-motion";
 import type { ButtonHTMLAttributes } from "react";
 
 interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
@@ -10,6 +11,7 @@ const Button = ({
   className = "",
   ...props
 }: ButtonProps) => {
+  const reduce = useReducedMotion();
   const variants = {
     primary:
       "bg-indigo-600 text-white hover:bg-indigo-700 shadow-lg shadow-indigo-600/20",
@@ -20,12 +22,14 @@ const Button = ({
   };
 
   return (
-    <button
+    <motion.button
+      whileHover={reduce ? undefined : { y: -2, scale: 1.02 }}
+      whileTap={reduce ? undefined : { scale: 0.97 }}
       {...props}
       className={`inline-flex items-center justify-center gap-2 rounded-xl px-6 py-3 font-semibold transition-all duration-300 disabled:cursor-not-allowed disabled:opacity-50 ${variants[variant]} ${className}`}
     >
       {children}
-    </button>
+    </motion.button>
   );
 };
 
