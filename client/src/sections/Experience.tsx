@@ -28,9 +28,9 @@ const Experience = () => {
             </Reveal>
 
             <Stagger className="space-y-5">
-              {content.degrees.map((degree) => (
-                <RevealItem key={degree.university}>
-                  <article className="rounded-2xl border border-[var(--border-color)] bg-[var(--bg-primary)] p-6 transition-all duration-300 hover:border-indigo-500/60 hover:shadow-xl hover:shadow-indigo-500/5">
+              {content.degrees.map((degree, index) => (
+                <RevealItem key={index}>
+                  <article className="rounded-2xl border border-[var(--border-color)] bg-[var(--bg-primary)] p-6 transition-all duration-300 hover:-translate-y-1 hover:border-indigo-500/60 hover:shadow-xl">
                     <h4 className="mb-2 text-lg font-bold">{degree.title}</h4>
 
                     <p className="mb-3 text-sm font-medium text-indigo-600 dark:text-indigo-400">
@@ -53,7 +53,7 @@ const Experience = () => {
             </Reveal>
 
             <Reveal direction="right">
-              <div className="h-full rounded-2xl border border-[var(--border-color)] bg-[var(--bg-primary)] p-6 transition-all duration-300 hover:border-indigo-500/60 hover:shadow-xl hover:shadow-indigo-500/5">
+              <div className="h-full rounded-2xl border border-[var(--border-color)] bg-[var(--bg-primary)] p-6 transition-all duration-300 hover:-translate-y-1 hover:border-indigo-500/60 hover:shadow-xl">
                 <p className="leading-8 text-[var(--text-secondary)]">
                   {content.practical}
                 </p>
