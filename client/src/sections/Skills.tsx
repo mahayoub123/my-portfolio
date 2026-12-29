@@ -56,6 +56,18 @@ const Skills = () => {
       name: "Django",
       category: content.categories.backend,
     },
+    {
+      name: "MongoDB",
+      category: content.categories.backend,
+    },
+    {
+      name: "Next.js-Client Side",
+      category: content.categories.frontend,
+    },
+    {
+      name: "Next.js-Server Side",
+      category: content.categories.backend,
+    },
   ];
 
   const motionProps = shouldReduceMotion

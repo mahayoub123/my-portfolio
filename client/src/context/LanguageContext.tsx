@@ -107,6 +107,32 @@ const translations = {
 
         items: [
           {
+            title: "Travel Website",
+            description:
+              "Frontend project built with Next.js, TailwindCSS and Typescript. This Project supports English and German languages. ",
+            image: "/images/travel.png",
+            technologies: ["Next.js", "TailwindCSS", "Typescript"],
+            liveUrl: "https://travel-website-pi-hazel.vercel.app/",
+            githubUrl: "",
+          },
+
+          {
+            title: "Employee Management System ",
+            description:
+              "A web application developed with React.js,Tailwind CSS,  MongoDB, Node.js and Express for managing employee data.This application has no deployed live version.",
+            image: "/images/ems.png",
+            technologies: [
+              "React.js",
+              "Tailwind CSS",
+              "MongoDB",
+              "Node.js",
+              "Express",
+            ],
+            liveUrl: "",
+            githubUrl:
+              "https://github.com/mahayoub123/employee-management-system",
+          },
+          {
             title: "Growsync Project",
             description:
               "Full-Stack multi page application developed with React.js, React Redux,Tailwind ,Typescript in front end and Node.js and Express in backend. This Project supports English and German languages. ",
@@ -253,7 +279,7 @@ const translations = {
 
         degrees: [
           {
-            title: "Information Engineering",
+            title: "Information System Engineering",
             university: "Syrian Virtual University",
             description:
               "Bachelor's degree specializing in Software Application Development.",
@@ -389,6 +415,32 @@ const translations = {
 
         items: [
           {
+            title: "Reise-Website",
+            description:
+              "Frontend-Projekt entwickelt mit Next.js, TailwindCSS und TypeScript. Dieses Projekt unterstützt die Sprachen Englisch und Deutsch. ",
+            image: "/images/travel.png",
+            technologies: ["Next.js", "TailwindCSS", "TypeScript"],
+            liveUrl: "https://travel-website-pi-hazel.vercel.app/",
+            githubUrl: "",
+          },
+
+          {
+            title: "Mitarbeiterverwaltungssystem ",
+            description:
+              "Eine Webanwendung entwickelt mit React.js, Tailwind CSS, MongoDB, Node.js und Express zur Verwaltung von Mitarbeiterdaten Die Anwendung hat keine bereitgestellte Live-Version.",
+            image: "/images/ems.png",
+            technologies: [
+              "React.js",
+              "Tailwind CSS",
+              "MongoDB",
+              "Node.js",
+              "Express",
+            ],
+            liveUrl: "",
+            githubUrl:
+              "https://github.com/mahayoub123/employee-management-system",
+          },
+          {
             title: "Growsync Projekt ",
             description:
               "Mehrseitige Full-Stack-Anwendung, entwickelt mit React.js, React Redux, Tailwind CSS und TypeScript im Front-End sowie Node.js und Express im Back-End. Das Projekt unterstützt die Sprachen Englisch und Deutsch. ",
@@ -514,7 +566,7 @@ const translations = {
             githubUrl: "",
           },
           {
-            title: "Health Website",
+            title: "Gesundheits Website",
             description:
               "Mehrseitige Anwendung, entwickelt mit React, Tailwind CSS, Redux und TypeScript",
             image: "/images/health website.png",
@@ -527,18 +579,18 @@ const translations = {
 
       experience: {
         eyebrow: "MEIN WERDEGANG",
-        title: "Ausbildung und Erfahrung",
+        title: "Bildung und Erfahrung",
         description:
           "Mein akademischer Hintergrund und meine praktische Erfahrung in der Webentwicklung.",
-        education: "Ausbildung",
+        education: "Bildung",
         projects: "Praktische Erfahrung",
 
         degrees: [
           {
-            title: "Information Engineering",
-            university: "Syrian Virtual University",
+            title: "Informatik",
+            university: "Syrische Virtuelle Universität",
             description:
-              "Bachelorabschluss mit Schwerpunkt Software Application Development.",
+              "Bachelorabschluss mit Schwerpunkt Softwareentwicklung.",
           },
           {
             title: "Betriebswirtschaftslehre",
