@@ -104,6 +104,7 @@ const translations = {
           "Here are some of the projects I have developed using modern web technologies.",
         livePreview: "Live Preview",
         github: "GitHub",
+        watchDemo: "Watch Demo",
 
         items: [
           {
@@ -412,6 +413,7 @@ const translations = {
           "Hier finden Sie einige Projekte, die ich mit modernen Webtechnologien entwickelt habe.",
         livePreview: "Website ansehen",
         github: "GitHub",
+        watchDemo: "Video ansehen",
 
         items: [
           {

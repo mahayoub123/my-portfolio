@@ -1,5 +1,5 @@
 import { motion, useReducedMotion } from "framer-motion";
-import { ExternalLink } from "lucide-react";
+import { ExternalLink, PlayCircle } from "lucide-react";
 import { useLanguage } from "../context/LanguageContext";
 
 export interface Project {
@@ -8,6 +8,7 @@ export interface Project {
   image: string;
   technologies: string[];
   liveUrl?: string;
+  videoUrl?: string;
   githubUrl?: string;
 }
 
@@ -21,7 +22,11 @@ const ProjectCard = ({ project }: ProjectCardProps) => {
   const reduce = useReducedMotion();
 
   return (
-    <motion.article whileHover={reduce ? undefined : { y: -8 }} transition={{ duration: 0.25 }} className="group overflow-hidden rounded-2xl border border-[var(--border-color)] bg-[var(--bg-primary)] transition-all duration-300 hover:shadow-xl">
+    <motion.article
+      whileHover={reduce ? undefined : { y: -8 }}
+      transition={{ duration: 0.25 }}
+      className="group overflow-hidden rounded-2xl border border-[var(--border-color)] bg-[var(--bg-primary)] transition-all duration-300 hover:shadow-xl"
+    >
       <div className="relative overflow-hidden">
         <motion.img
           initial={reduce ? false : { scale: 1.08, opacity: 0.7 }}
@@ -55,7 +60,8 @@ const ProjectCard = ({ project }: ProjectCardProps) => {
           ))}
         </div>
 
-        <div className="flex flex-wrap gap-4">
+        <div className="flex flex-wrap items-center gap-x-5 gap-y-3">
+          {/* Live Demo */}
           {project.liveUrl && (
             <a
               href={project.liveUrl}
@@ -68,6 +74,20 @@ const ProjectCard = ({ project }: ProjectCardProps) => {
             </a>
           )}
 
+          {/* Video Demo */}
+          {project.videoUrl && (
+            <a
+              href={project.videoUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 text-sm font-semibold text-emerald-600 transition-colors hover:text-emerald-500 dark:text-emerald-400"
+            >
+              {content.watchDemo}
+              <PlayCircle size={17} />
+            </a>
+          )}
+
+          {/* GitHub */}
           {project.githubUrl && (
             <a
               href={project.githubUrl}
