@@ -118,6 +118,21 @@ const translations = {
           },
 
           {
+            title: "Emuphoria Website ",
+            description:
+              "Full-Stack multi page application developed with React ,Tailwind and Typescript in front-end and Node.js with express server in back-end in this website user can buy virtual products .This website has no deploy link.You can clone the Github repo below. This project supports English and German languages. ",
+            image: "/images/euphoria-website.png",
+            technologies: [
+              "React.js",
+              "Tailwind CSS",
+              "Typescript",
+              "Node.js",
+              "Express",
+            ],
+            liveUrl: "",
+            githubUrl: "https://github.com/mahayoub123/euphoria",
+          },
+          {
             title: "Employee Management System ",
             description:
               "A web application developed with React.js,Tailwind CSS,  MongoDB, Node.js and Express for managing employee data.This application has no deployed live version.",
@@ -424,6 +439,22 @@ const translations = {
             technologies: ["Next.js", "TailwindCSS", "TypeScript"],
             liveUrl: "https://travel-website-pi-hazel.vercel.app/",
             githubUrl: "",
+          },
+
+          {
+            title: "Emuphoria Website ",
+            description:
+              "Online-Shop für virtuelle Produkte, entwickelt mit React, Tailwind CSS und TypeScript im Front-End sowie Node.js und Express im Back-End. Dieses Projekt unterstützt die Sprachen Englisch und Deutsch.",
+            image: "/images/euphoria-website.png",
+            technologies: [
+              "React.js",
+              "Tailwind CSS",
+              "Typescript",
+              "Node.js",
+              "Express",
+            ],
+            liveUrl: "",
+            githubUrl: "https://github.com/mahayoub123/euphoria",
           },
 
           {
