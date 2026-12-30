@@ -140,6 +140,7 @@ const translations = {
             technologies: [
               "React.js",
               "Tailwind CSS",
+              "TypeScript",
               "MongoDB",
               "Node.js",
               "Express",
@@ -465,6 +466,7 @@ const translations = {
             technologies: [
               "React.js",
               "Tailwind CSS",
+              "TypeScript",
               "MongoDB",
               "Node.js",
               "Express",
