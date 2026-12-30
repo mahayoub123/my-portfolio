@@ -444,7 +444,7 @@ const translations = {
           {
             title: "Emuphoria Website ",
             description:
-              "Online-Shop für virtuelle Produkte, entwickelt mit React, Tailwind CSS und TypeScript im Front-End sowie Node.js und Express im Back-End. Dieses Projekt unterstützt die Sprachen Englisch und Deutsch.",
+              "Full-Stack-Multi-Page-Anwendung, entwickelt mit React, Tailwind und TypeScript im Frontend sowie Node.js mit einem Express-Server im Backend. Auf dieser Website können Nutzer virtuelle Produkte kaufen. Für die Website gibt es keinen Live-Link. Sie können das unten stehende GitHub-Repository klonen. Dieses Projekt unterstützt die Sprachen Englisch und Deutsch",
             image: "/images/euphoria-website.png",
             technologies: [
               "React.js",
